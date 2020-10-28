@@ -14,14 +14,16 @@ vb:
 ```let thisArray = [true, true, undefined, false, null];
 let thatArray = [...thisArray];
 // thatArray equals [true, true, undefined, false, null]
-// thisArray remains unchanged and thatArray contains the same elements as thisArray```
+// thisArray remains unchanged and thatArray contains the same elements as thisArray
+```
 
 Ook kan je arrays combineren met elkaar.
 vb:
 ```let thisArray = ['sage', 'rosemary', 'parsley', 'thyme'];
 
 let thatArray = ['basil', 'cilantro', ...thisArray, 'coriander'];
-// thatArray now equals ['basil', 'cilantro', 'sage', 'rosemary', 'parsley', 'thyme', 'coriander']```
+// thatArray now equals ['basil', 'cilantro', 'sage', 'rosemary', 'parsley', 'thyme', 'coriander']
+```
 
 indexOf(): checken of er een bepaald item in de array zit
 vb:
@@ -29,13 +31,15 @@ vb:
 
 fruits.indexOf('dates'); // returns -1
 fruits.indexOf('oranges'); // returns 2
-fruits.indexOf('pears'); // returns 1, the first index at which the element exists```
+fruits.indexOf('pears'); // returns 1, the first index at which the element exists
+```
 
 hasOwnProperty(): Checken of iets een bepaalde 'property' heeft.
 vb:
 ```users.hasOwnProperty('Alan');
 'Alan' in users;
-// both return true```
+// both return true
+```
 
 object.keys(): geeft de keys van een bepaald object terug.
 vb:
@@ -66,5 +70,6 @@ function getArrayOfUsers(obj) {
 }
 
 console.log(getArrayOfUsers(users));
-// [ 'Alan', 'Jeff', 'Sarah', 'Ryan' ]```
+// [ 'Alan', 'Jeff', 'Sarah', 'Ryan' ]
+```
 
