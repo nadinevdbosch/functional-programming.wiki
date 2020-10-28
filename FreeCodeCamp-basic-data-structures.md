@@ -1,4 +1,4 @@
-Korte samenvatting van wat ik heb geleerd bij FreeCodeCamp
+## Korte samenvatting van wat ik heb geleerd bij FreeCodeCamp
 
 pop(): Verwijdert een item aan het eind van de array
 push(): Voegt een item toe aan het eind van de array
