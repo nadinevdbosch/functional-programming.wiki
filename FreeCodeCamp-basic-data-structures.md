@@ -1,13 +1,13 @@
 ## Korte samenvatting van wat ik heb geleerd bij FreeCodeCamp
 
-**pop():** Verwijdert een item aan het eind van de array
-**push():** Voegt een item toe aan het eind van de array
-**shift():** Verwijdert een item aan het begin van de array
-**unshift():** Voegt een item toe aan het begin van de array
-**splice():** Voegt meerdere items toe aan een array (kan ook midden in de array zijn)
-vb: array.splice(index, howmany, item1, ....., itemX)
-**slice():** Verwijdert meerdere items uit een array (kan ook midden in de array zijn)
-vb: array.slice(start, end)
+* **pop():** Verwijdert een item aan het eind van de array
+* **push():** Voegt een item toe aan het eind van de array
+* **shift():** Verwijdert een item aan het begin van de array
+* **unshift():** Voegt een item toe aan het begin van de array
+* **splice():** Voegt meerdere items toe aan een array (kan ook midden in de array zijn)
+ vb: array.splice(index, howmany, item1, ....., itemX)
+* **slice():** Verwijdert meerdere items uit een array (kan ook midden in de array zijn)
+ vb: array.slice(start, end)
 
 **spread operator '...' :** hiermee kan je een bijvoorbeeld een array kopieëren.
 vb: 
