@@ -4,10 +4,10 @@ De opdracht die wij van De Volkskrant gekregen hebben is om op zoek te gaan naar
 De Volkskrant is een Nederlands dagblad. Naast het NRC Handelsblad en Trouw wordt De Volkskrant gezien als een Nederlandse kwaliteitskrant. De krant is zowel in op papier als online te lezen. 
 
 ## Stakeholders
-•	Onze docenten van de tech-track
-•	Het Datateam van De Volkskrant 
-•	De data-journalisten van De Volkskrant
-•	De lezers van De Volkskrant (op papier)
-•	De digitale lezers van De Volkskrant
-•	Pers/Media
-•	Concurrenten (NRC en Trouw)
+* Onze docenten van de tech-track
+* Het Datateam van De Volkskrant 
+* De data-journalisten van De Volkskrant
+* De lezers van De Volkskrant (op papier)
+* De digitale lezers van De Volkskrant
+* Pers/Media
+* Concurrenten (NRC en Trouw)
