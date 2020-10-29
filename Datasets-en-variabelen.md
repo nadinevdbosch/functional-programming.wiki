@@ -8,9 +8,9 @@ Hierbij heb ik voor mijn onderzoeksvragen de volgende variabelen nodig:
 
 
 Ook heb ik nog gekeken naar de dataset over de [specificaties van de parkeergebieden](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s). Daarbij vond ik de volgende variabelen interessant:
-*** Capacity**
-*** ChargingPointCapacity**
-*** DisabledAccess**
+* ** Capacity**
+* ** ChargingPointCapacity**
+* ** DisabledAccess**
 
 Toch kwam ik er met deze variabelen niet uit qua onderzoeksvragen, maar misschien kan ik ze later nog ergens gebruiken.
 
