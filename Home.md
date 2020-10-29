@@ -2,7 +2,7 @@
 
 Hier in mijn wiki vind je mijn proces van het vak functional programming
 
-# INHOUD
+# Inhoud
 
 ## :bar_chart: Proces
 * [Debriefing](https://github.com/nadinevdbosch/functional-programming/wiki/Debriefing)
