@@ -7,5 +7,5 @@
 * Welke kleur is het populairst?
 
 
-Ik twijfel of mn vragen nog iets te algemeen zijn. Ik wil misschien nog kijken naar de richtlijnen voor taxi's en daar wat mee doen.
+Ik twijfel of mn vragen nog iets te algemeen zijn. Ik heb gezocht naar de richtlijnen van taxi's, maar kon daar niet echt wat over vinden.
 Verder zijn alle tips welkom :)
